@@ -1,0 +1,1 @@
+Repositório aberto sob licença MIT — use sem se matricular. As 54 aulas do curso estão em **[turing.education/finops](https://turing.education/finops)**. Quando esta wiki divergir dos arquivos do repositório, o repositório está certo.
